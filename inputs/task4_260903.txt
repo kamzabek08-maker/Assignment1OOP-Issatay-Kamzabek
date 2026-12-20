@@ -1,0 +1,13 @@
+6
+10 20 20 30 50 80
+put S1 15
+put S2 35
+put S3 5
+put S4 50
+put S5 5
+put S6 20
+take S2
+take S5
+put S7 40
+put S8 15
+report

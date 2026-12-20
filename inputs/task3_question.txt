@@ -1,0 +1,7 @@
+2
+20 30
+put S1 10
+put S2 10
+take S1
+put S3 25
+report
